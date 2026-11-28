@@ -1,7 +1,7 @@
 <h2 align="center">Hi 👋, I'm 
-	<a href="https://artbindu-app.github.io/whoami/index.html" target="_blank">
+	<a href="https://artbindu.github.io/cv/" target="_blank">
         Biswasindhu Mandal 
-	    <img align="center" padding="1px" src="https://artbindu-app.github.io/whoami/favicon.ico" height="30px">
+	    <img align="center" padding="1px" src="https://artbindu.github.io/cv/favicon.ico" height="30px">
 	</a>
 </h2>
 <h3 align="center">
@@ -89,10 +89,11 @@
 
 ## My Website
 
-- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/ott_player/ott-player-lab/index.html" target="_blank"><img src="https://img.shields.io/badge/🔮-Explore Streaming Experiences✨-purple?logo=Math&logoColor=black"></a>
-- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/ott_player/index.html" target="_blank"><img src="https://img.shields.io/badge/📺 OTT-Player-orange"></a>
-- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/IndiaSoloTour/index.html" target="_blank"><img src="https://img.shields.io/badge/🇮🇳 Travel-Guide-purple"></a>
-- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/numerology/index.html" target="_blank"><img src="https://img.shields.io/badge/♍-Numerology✡️-gold"></a>
+- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/live/ott-player-lab/" target="_blank"><img src="https://img.shields.io/badge/🔮-Explore Streaming Experiences✨-purple?logo=Math&logoColor=black"></a>
+- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/live/ott-player/" target="_blank"><img src="https://img.shields.io/badge/📺 OTT-Player-orange"></a>
+- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/live/IndiaSoloTour/" target="_blank"><img src="https://img.shields.io/badge/🇮🇳 Travel-Guide-purple"></a>
+- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/live/numerology/" target="_blank"><img src="https://img.shields.io/badge/♍-Numerology✡️-gold"></a>
+- <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu.github.io/cv/" target="_blank"><img src="https://img.shields.io/badge/Digital-CV-teal"></a>
 - <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu-app.github.io/roundoff_number/index.html" target="_blank"><img src="https://img.shields.io/badge/✄-Round Off Decimal Number-blue?logo=Math&logoColor=black"></a>
 - <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu-app.github.io/essential_command/index.html" target="_blank"><img src="https://img.shields.io/badge/Essential Command-black?logo=app-store&logoColor=white"></a>
 - <img src="https://img.shields.io/badge/📌-ebf4f4"> <a href="https://artbindu-app.github.io/roundoff_number/converter.html" target="_blank"><img src="https://img.shields.io/badge/📟 Basic Convertor-purple"></a>
