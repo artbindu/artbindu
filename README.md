@@ -112,4 +112,9 @@
 - <img src="https://img.shields.io/badge/✔-logo"> <a href="https://github.com/videojs/video.js/issues/8306" target="_blank"><img src="https://img.shields.io/badge/videojs-purple"></a>
 - <img src="https://img.shields.io/badge/✔-logo"> <a href="https://github.com/oracle/node-oracledb/issues/1681" target="_blank"><img src="https://img.shields.io/badge/Oracle SQL-pink"></a>
 
+<div align="center">
+
+## 1️⃣ 8️⃣ 2️⃣ 5️⃣
+
+</div>
 <!-- All log list: https://github.com/inttter/md-badges?tab=readme-ov-file#-app-store -->
